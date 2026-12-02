@@ -1,6 +1,6 @@
 [schematic]
 
-name="核融合 最大 52枠/262W"
+name="核融合 最大 50枠/264W"
 windows=[{
 "container_data": {
 "PanelContainer/MainContainer/Materials/Water": {
@@ -915,31 +915,6 @@ windows=[{
 "window": "electrolyzer"
 }, {
 "container_data": {
-"PanelContainer/MainContainer/Materials/HeavyWater": {
-"id": "2b96c2eb5044",
-"outputs_id": Array[String]([]),
-"resource": "heavy_water",
-"variation": 0
-},
-"PanelContainer/MainContainer/Power": {
-"id": "99cfad681b26",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Product": {
-"id": "9a37c61e5b5a",
-"outputs_id": Array[String](["0a82e1f4fdd7"]),
-"resource": "deuterium",
-"variation": 0
-}
-},
-"filename": "window_electrolyzer.tscn",
-"name": "electrolyzer60",
-"position": Vector2(8340, 1440),
-"window": "electrolyzer"
-}, {
-"container_data": {
 "PanelContainer/MainContainer/Materials/Water": {
 "id": "71031a43f8c9",
 "outputs_id": Array[String]([]),
@@ -1343,63 +1318,6 @@ windows=[{
 "window": "evaporation_tank"
 }, {
 "container_data": {
-"PanelContainer/MainContainer/Materials/Water": {
-"id": "c26e7e1a14f1",
-"outputs_id": Array[String]([]),
-"resource": "water",
-"variation": 0
-},
-"PanelContainer/MainContainer/Product": {
-"id": "76b52842e01e",
-"outputs_id": Array[String](["cf7467895717"]),
-"resource": "lithium",
-"variation": 0
-}
-},
-"filename": "window_evaporation_tank.tscn",
-"name": "evaporation_tank20",
-"position": Vector2(7080, 2400),
-"window": "evaporation_tank"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "ee6bf6b5cfd6",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "dbcbfc2376ec",
-"outputs_id": Array[String](["050fee68224e"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump30",
-"position": Vector2(6240, 1380),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "5ab7d32fd696",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "a0eea409ae2d",
-"outputs_id": Array[String](["5f0bd9265a5f"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump50",
-"position": Vector2(6240, 1560),
-"window": "overclocked_pump"
-}, {
-"container_data": {
 "PanelContainer/MainContainer/Input/0": {
 "id": "37579807e5c5",
 "outputs_id": Array[String]([]),
@@ -1447,8 +1365,27 @@ windows=[{
 "name": "resource_flow_manager10",
 "position": Vector2(6660, 540),
 "ratio": 13.0,
-"ratio2": 12.0,
+"ratio2": 7.0,
 "window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "8d0ad7838f41",
+"outputs_id": Array[String](["c14873461524"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "297433c2c12b",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine30",
+"position": Vector2(9600, 840),
+"window": "steam_turbine"
 }, {
 "container_data": {
 "PanelContainer/MainContainer/Input/0": {
@@ -1489,7 +1426,7 @@ windows=[{
 },
 "PanelContainer/MainContainer/Output2/Splitted": {
 "id": "a0c4a68adda3",
-"outputs_id": Array[String](["71031a43f8c9", "58ea03f8b15e", "c26e7e1a14f1"]),
+"outputs_id": Array[String](["71031a43f8c9", "58ea03f8b15e"]),
 "resource": "water",
 "variation": 0
 }
@@ -1497,142 +1434,9 @@ windows=[{
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager20",
 "position": Vector2(6660, 1140),
-"ratio": 2.0,
-"ratio2": 7.0,
+"ratio": 19.0,
+"ratio2": 36.0,
 "window": "resource_flow_manager"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "34ddeac91633",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "988d2cc3dd81",
-"outputs_id": Array[String](["37579807e5c5"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump10",
-"position": Vector2(6240, 840),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "a4364ab69ad4",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "5489ebd8d59d",
-"outputs_id": Array[String](["924e4fef4c63"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump00",
-"position": Vector2(6240, 1200),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "cc075c50e8f9",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "b37d2105aa19",
-"outputs_id": Array[String](["2f4e5dcf78a8"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump20",
-"position": Vector2(6240, 1020),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "c12079de9e42",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "171a115c6e30",
-"outputs_id": Array[String](["2b6dbadc01bf"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump80",
-"position": Vector2(6240, 1980),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "895d97298da9",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "74e566a8a52e",
-"outputs_id": Array[String](["80bf95ba7d2e"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump70",
-"position": Vector2(6240, 2160),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "e11f6eda2d09",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "76fa19b40746",
-"outputs_id": Array[String](["f0a35702ec28"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump60",
-"position": Vector2(6240, 1800),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "8d0ad7838f41",
-"outputs_id": Array[String](["c14873461524"]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Steam": {
-"id": "297433c2c12b",
-"outputs_id": Array[String]([]),
-"resource": "steam",
-"variation": 0
-}
-},
-"filename": "window_steam_turbine.tscn",
-"name": "steam_turbine30",
-"position": Vector2(9600, 840),
-"window": "steam_turbine"
 }, {
 "container_data": {
 "PanelContainer/MainContainer/Input/0": {
@@ -1667,7 +1471,7 @@ windows=[{
 },
 "PanelContainer/MainContainer/Output": {
 "id": "940a3cf2dabf",
-"outputs_id": Array[String](["34ddeac91633", "cc075c50e8f9", "a4364ab69ad4", "ee6bf6b5cfd6", "5ab7d32fd696", "e11f6eda2d09", "c12079de9e42", "895d97298da9", "037ca6c01f16", "fb8d68433f4a", "2d58fc1abb8f", "d92476cd5fd8", "bd874e1fb4e4", "18893efaf6db", "1d6c52993c31", "99cfad681b26", "bd61b34c8f9b", "1c9ca5d7dff8", "f80daec968ff", "29e51114e717", "ce7ae6383424", "882fce696dc9", "3fca41c018f6", "68f6a4f33509", "3e37e7006271"]),
+"outputs_id": Array[String](["34ddeac91633", "cc075c50e8f9", "a4364ab69ad4", "ee6bf6b5cfd6", "5ab7d32fd696", "e11f6eda2d09", "c12079de9e42", "037ca6c01f16", "fb8d68433f4a", "2d58fc1abb8f", "d92476cd5fd8", "bd874e1fb4e4", "18893efaf6db", "1d6c52993c31", "99cfad681b26", "bd61b34c8f9b", "1c9ca5d7dff8", "f80daec968ff", "29e51114e717", "ce7ae6383424", "882fce696dc9", "3fca41c018f6", "68f6a4f33509", "3e37e7006271"]),
 "resource": "power",
 "variation": 0
 }
@@ -1676,6 +1480,164 @@ windows=[{
 "name": "power_line010",
 "position": Vector2(6240, 540),
 "window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "cc075c50e8f9",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "b37d2105aa19",
+"outputs_id": Array[String](["2f4e5dcf78a8"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump20",
+"position": Vector2(6240, 1080),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a4364ab69ad4",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "5489ebd8d59d",
+"outputs_id": Array[String](["924e4fef4c63"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump00",
+"position": Vector2(6240, 1260),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "ee6bf6b5cfd6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "dbcbfc2376ec",
+"outputs_id": Array[String](["050fee68224e"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump30",
+"position": Vector2(6240, 1440),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "e11f6eda2d09",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "76fa19b40746",
+"outputs_id": Array[String](["2b6dbadc01bf"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump60",
+"position": Vector2(6240, 1920),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "c12079de9e42",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "171a115c6e30",
+"outputs_id": Array[String](["80bf95ba7d2e"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump80",
+"position": Vector2(6240, 2100),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "5ab7d32fd696",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "a0eea409ae2d",
+"outputs_id": Array[String](["f0a35702ec28"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump50",
+"position": Vector2(6240, 1740),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "34ddeac91633",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "988d2cc3dd81",
+"outputs_id": Array[String](["37579807e5c5"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump10",
+"position": Vector2(6240, 900),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "2b96c2eb5044",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "99cfad681b26",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "9a37c61e5b5a",
+"outputs_id": Array[String](["0a82e1f4fdd7"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer60",
+"position": Vector2(8340, 1440),
+"window": "electrolyzer"
 }]
 connectors={
 "014e7ed35031": {
@@ -1819,9 +1781,6 @@ connectors={
 "5e9ffa7a70ce": {
 "custom_points": Array[Vector2]([])
 },
-"5f0bd9265a5f": {
-"custom_points": Array[Vector2]([])
-},
 "5f3730a618f4": {
 "custom_points": Array[Vector2]([])
 },
@@ -1868,9 +1827,6 @@ connectors={
 "custom_points": Array[Vector2]([])
 },
 "8851b47b44a7": {
-"custom_points": Array[Vector2]([])
-},
-"895d97298da9": {
 "custom_points": Array[Vector2]([])
 },
 "898373761093": {
@@ -1945,9 +1901,6 @@ connectors={
 "c20ff1d983d7": {
 "custom_points": Array[Vector2]([])
 },
-"c26e7e1a14f1": {
-"custom_points": Array[Vector2]([])
-},
 "c69c24eecd05": {
 "custom_points": Array[Vector2]([])
 },
@@ -1967,9 +1920,6 @@ connectors={
 "custom_points": Array[Vector2]([])
 },
 "ce7ae6383424": {
-"custom_points": Array[Vector2]([])
-},
-"cf7467895717": {
 "custom_points": Array[Vector2]([])
 },
 "d0ee39b3c060": {
