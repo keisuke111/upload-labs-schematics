@@ -18,7 +18,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter10",
-"position": Vector2(7080, 540),
+"position": Vector2(900, 60),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -56,7 +56,7 @@ windows=[{
 "filename": "window_fusion_reactor.tscn",
 "injection": 16,
 "name": "fusion_reactor00",
-"position": Vector2(9180, 540),
+"position": Vector2(3000, 60),
 "window": "fusion_reactor"
 }, {
 "container_data": {
@@ -81,7 +81,7 @@ windows=[{
 },
 "filename": "window_electrolyzer.tscn",
 "name": "electrolyzer10",
-"position": Vector2(7920, 540),
+"position": Vector2(1740, 60),
 "window": "electrolyzer"
 }, {
 "container_data": {
@@ -130,7 +130,7 @@ windows=[{
 },
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager40",
-"position": Vector2(8760, 1740),
+"position": Vector2(2580, 1260),
 "ratio": 1.0,
 "ratio2": 0.0,
 "window": "resource_flow_manager"
@@ -181,7 +181,7 @@ windows=[{
 },
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager30",
-"position": Vector2(8760, 540),
+"position": Vector2(2580, 60),
 "ratio": 1.0,
 "ratio2": 0.0,
 "window": "resource_flow_manager"
@@ -226,7 +226,7 @@ windows=[{
 },
 "filename": "window_power_line.tscn",
 "name": "power_line20",
-"position": Vector2(10020, 1740),
+"position": Vector2(3420, 1860),
 "window": "power_line"
 }, {
 "container_data": {
@@ -275,7 +275,7 @@ windows=[{
 },
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager60",
-"position": Vector2(8760, 1140),
+"position": Vector2(2580, 660),
 "ratio": 1.0,
 "ratio2": 0.0,
 "window": "resource_flow_manager"
@@ -296,7 +296,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine70",
-"position": Vector2(10020, 840),
+"position": Vector2(3420, 960),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -345,7 +345,7 @@ windows=[{
 },
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager70",
-"position": Vector2(8760, 2340),
+"position": Vector2(2580, 1860),
 "ratio": 1.0,
 "ratio2": 0.0,
 "window": "resource_flow_manager"
@@ -366,7 +366,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine60",
-"position": Vector2(10020, 1140),
+"position": Vector2(3420, 1260),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -385,7 +385,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine51",
-"position": Vector2(10020, 1440),
+"position": Vector2(3420, 1560),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -428,27 +428,8 @@ windows=[{
 },
 "filename": "window_power_line.tscn",
 "name": "power_line11",
-"position": Vector2(9600, 1740),
+"position": Vector2(3000, 1860),
 "window": "power_line"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "f26b0ee393c6",
-"outputs_id": Array[String](["d0ee39b3c060"]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Steam": {
-"id": "5f3730a618f4",
-"outputs_id": Array[String]([]),
-"resource": "steam",
-"variation": 0
-}
-},
-"filename": "window_steam_turbine.tscn",
-"name": "steam_turbine40",
-"position": Vector2(9600, 540),
-"window": "steam_turbine"
 }, {
 "container_data": {
 "PanelContainer/MainContainer/Materials/HeavyWater": {
@@ -472,7 +453,7 @@ windows=[{
 },
 "filename": "window_electrolyzer.tscn",
 "name": "electrolyzer20",
-"position": Vector2(8340, 540),
+"position": Vector2(2160, 60),
 "window": "electrolyzer"
 }, {
 "container_data": {
@@ -491,7 +472,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine20",
-"position": Vector2(9600, 1140),
+"position": Vector2(3000, 1260),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -510,7 +491,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine00",
-"position": Vector2(9600, 1440),
+"position": Vector2(3000, 1560),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -529,7 +510,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine80",
-"position": Vector2(10020, 540),
+"position": Vector2(3420, 660),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -572,7 +553,7 @@ windows=[{
 },
 "filename": "window_power_line.tscn",
 "name": "power_line40",
-"position": Vector2(10440, 1740),
+"position": Vector2(3840, 1860),
 "window": "power_line"
 }, {
 "container_data": {
@@ -615,7 +596,7 @@ windows=[{
 },
 "filename": "window_power_line.tscn",
 "name": "power_line00",
-"position": Vector2(10860, 1740),
+"position": Vector2(4260, 1860),
 "window": "power_line"
 }, {
 "container_data": {
@@ -634,7 +615,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine100",
-"position": Vector2(10440, 1440),
+"position": Vector2(3840, 1560),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -653,7 +634,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine90",
-"position": Vector2(10440, 1140),
+"position": Vector2(3840, 1260),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -672,45 +653,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine120",
-"position": Vector2(10440, 840),
-"window": "steam_turbine"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "a2d4a03e0dd7",
-"outputs_id": Array[String](["81306be2610c"]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Steam": {
-"id": "04e9b6940b00",
-"outputs_id": Array[String]([]),
-"resource": "steam",
-"variation": 0
-}
-},
-"filename": "window_steam_turbine.tscn",
-"name": "steam_turbine110",
-"position": Vector2(10440, 540),
-"window": "steam_turbine"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "231fa16c751d",
-"outputs_id": Array[String](["e79298804738"]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Steam": {
-"id": "44291c626a60",
-"outputs_id": Array[String]([]),
-"resource": "steam",
-"variation": 0
-}
-},
-"filename": "window_steam_turbine.tscn",
-"name": "steam_turbine130",
-"position": Vector2(10860, 540),
+"position": Vector2(3840, 960),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -729,7 +672,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine160",
-"position": Vector2(10860, 840),
+"position": Vector2(4260, 960),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -748,7 +691,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine150",
-"position": Vector2(10860, 1140),
+"position": Vector2(4260, 1260),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -767,7 +710,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine140",
-"position": Vector2(10860, 1440),
+"position": Vector2(4260, 1560),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -786,7 +729,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter30",
-"position": Vector2(7500, 540),
+"position": Vector2(1320, 60),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -811,7 +754,7 @@ windows=[{
 },
 "filename": "window_electrolyzer.tscn",
 "name": "electrolyzer00",
-"position": Vector2(7920, 840),
+"position": Vector2(1740, 360),
 "window": "electrolyzer"
 }, {
 "container_data": {
@@ -836,7 +779,7 @@ windows=[{
 },
 "filename": "window_electrolyzer.tscn",
 "name": "electrolyzer40",
-"position": Vector2(8340, 840),
+"position": Vector2(2160, 360),
 "window": "electrolyzer"
 }, {
 "container_data": {
@@ -861,7 +804,7 @@ windows=[{
 },
 "filename": "window_electrolyzer.tscn",
 "name": "electrolyzer30",
-"position": Vector2(7920, 1140),
+"position": Vector2(1740, 660),
 "window": "electrolyzer"
 }, {
 "container_data": {
@@ -886,7 +829,7 @@ windows=[{
 },
 "filename": "window_electrolyzer.tscn",
 "name": "electrolyzer50",
-"position": Vector2(8340, 1140),
+"position": Vector2(2160, 660),
 "window": "electrolyzer"
 }, {
 "container_data": {
@@ -911,7 +854,7 @@ windows=[{
 },
 "filename": "window_electrolyzer.tscn",
 "name": "electrolyzer70",
-"position": Vector2(7920, 1440),
+"position": Vector2(1740, 960),
 "window": "electrolyzer"
 }, {
 "container_data": {
@@ -930,7 +873,7 @@ windows=[{
 },
 "filename": "window_evaporation_tank.tscn",
 "name": "evaporation_tank00",
-"position": Vector2(7080, 1800),
+"position": Vector2(900, 1320),
 "window": "evaporation_tank"
 }, {
 "container_data": {
@@ -979,7 +922,7 @@ windows=[{
 },
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager50",
-"position": Vector2(7500, 1800),
+"position": Vector2(1320, 1320),
 "ratio": 1.0,
 "ratio2": 0.0,
 "window": "resource_flow_manager"
@@ -1006,7 +949,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator00",
-"position": Vector2(7920, 1800),
+"position": Vector2(1740, 1320),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1031,7 +974,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator30",
-"position": Vector2(8340, 1800),
+"position": Vector2(2160, 1320),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1056,7 +999,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator10",
-"position": Vector2(7920, 2100),
+"position": Vector2(1740, 1620),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1081,7 +1024,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator40",
-"position": Vector2(8340, 2100),
+"position": Vector2(2160, 1620),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1106,7 +1049,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator20",
-"position": Vector2(7920, 2400),
+"position": Vector2(1740, 1920),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1131,7 +1074,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator50",
-"position": Vector2(8340, 2400),
+"position": Vector2(2160, 1920),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1156,7 +1099,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator60",
-"position": Vector2(7920, 2700),
+"position": Vector2(1740, 2220),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1181,7 +1124,7 @@ windows=[{
 },
 "filename": "window_neutron_activator.tscn",
 "name": "neutron_activator70",
-"position": Vector2(8340, 2700),
+"position": Vector2(2160, 2220),
 "window": "neutron_activator"
 }, {
 "container_data": {
@@ -1200,7 +1143,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter40",
-"position": Vector2(7500, 840),
+"position": Vector2(1320, 360),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -1219,7 +1162,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter50",
-"position": Vector2(7500, 1140),
+"position": Vector2(1320, 660),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -1238,7 +1181,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter70",
-"position": Vector2(7500, 1440),
+"position": Vector2(1320, 960),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -1257,7 +1200,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter00",
-"position": Vector2(7080, 840),
+"position": Vector2(900, 360),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -1276,7 +1219,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter20",
-"position": Vector2(7080, 1140),
+"position": Vector2(900, 660),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -1295,7 +1238,7 @@ windows=[{
 },
 "filename": "window_water_filter.tscn",
 "name": "water_filter60",
-"position": Vector2(7080, 1440),
+"position": Vector2(900, 960),
 "window": "water_filter"
 }, {
 "container_data": {
@@ -1314,7 +1257,7 @@ windows=[{
 },
 "filename": "window_evaporation_tank.tscn",
 "name": "evaporation_tank10",
-"position": Vector2(7080, 2100),
+"position": Vector2(900, 1620),
 "window": "evaporation_tank"
 }, {
 "container_data": {
@@ -1363,7 +1306,7 @@ windows=[{
 },
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager10",
-"position": Vector2(6660, 540),
+"position": Vector2(480, 60),
 "ratio": 13.0,
 "ratio2": 7.0,
 "window": "resource_flow_manager"
@@ -1384,7 +1327,7 @@ windows=[{
 },
 "filename": "window_steam_turbine.tscn",
 "name": "steam_turbine30",
-"position": Vector2(9600, 840),
+"position": Vector2(3000, 960),
 "window": "steam_turbine"
 }, {
 "container_data": {
@@ -1433,10 +1376,225 @@ windows=[{
 },
 "filename": "window_resource_flow_manager.tscn",
 "name": "resource_flow_manager20",
-"position": Vector2(6660, 1140),
+"position": Vector2(480, 660),
 "ratio": 19.0,
 "ratio2": 36.0,
 "window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "cc075c50e8f9",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "b37d2105aa19",
+"outputs_id": Array[String](["2f4e5dcf78a8"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump20",
+"position": Vector2(60, 600),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a4364ab69ad4",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "5489ebd8d59d",
+"outputs_id": Array[String](["924e4fef4c63"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump00",
+"position": Vector2(60, 780),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "ee6bf6b5cfd6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "dbcbfc2376ec",
+"outputs_id": Array[String](["050fee68224e"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump30",
+"position": Vector2(60, 960),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "e11f6eda2d09",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "76fa19b40746",
+"outputs_id": Array[String](["2b6dbadc01bf"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump60",
+"position": Vector2(60, 1440),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "c12079de9e42",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "171a115c6e30",
+"outputs_id": Array[String](["80bf95ba7d2e"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump80",
+"position": Vector2(60, 1620),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "5ab7d32fd696",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "a0eea409ae2d",
+"outputs_id": Array[String](["f0a35702ec28"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump50",
+"position": Vector2(60, 1260),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "34ddeac91633",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "988d2cc3dd81",
+"outputs_id": Array[String](["37579807e5c5"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump10",
+"position": Vector2(60, 420),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "2b96c2eb5044",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "99cfad681b26",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "9a37c61e5b5a",
+"outputs_id": Array[String](["0a82e1f4fdd7"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer60",
+"position": Vector2(2160, 960),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a2d4a03e0dd7",
+"outputs_id": Array[String](["81306be2610c"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "04e9b6940b00",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine110",
+"position": Vector2(3840, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "231fa16c751d",
+"outputs_id": Array[String](["e79298804738"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "44291c626a60",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine130",
+"position": Vector2(4260, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "f26b0ee393c6",
+"outputs_id": Array[String](["d0ee39b3c060"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "5f3730a618f4",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine40",
+"position": Vector2(3000, 660),
+"window": "steam_turbine"
 }, {
 "container_data": {
 "PanelContainer/MainContainer/Input/0": {
@@ -1478,166 +1636,8 @@ windows=[{
 },
 "filename": "window_power_line.tscn",
 "name": "power_line010",
-"position": Vector2(6240, 540),
+"position": Vector2(60, 60),
 "window": "power_line"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "cc075c50e8f9",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "b37d2105aa19",
-"outputs_id": Array[String](["2f4e5dcf78a8"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump20",
-"position": Vector2(6240, 1080),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "a4364ab69ad4",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "5489ebd8d59d",
-"outputs_id": Array[String](["924e4fef4c63"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump00",
-"position": Vector2(6240, 1260),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "ee6bf6b5cfd6",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "dbcbfc2376ec",
-"outputs_id": Array[String](["050fee68224e"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump30",
-"position": Vector2(6240, 1440),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "e11f6eda2d09",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "76fa19b40746",
-"outputs_id": Array[String](["2b6dbadc01bf"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump60",
-"position": Vector2(6240, 1920),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "c12079de9e42",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "171a115c6e30",
-"outputs_id": Array[String](["80bf95ba7d2e"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump80",
-"position": Vector2(6240, 2100),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "5ab7d32fd696",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "a0eea409ae2d",
-"outputs_id": Array[String](["f0a35702ec28"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump50",
-"position": Vector2(6240, 1740),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Power": {
-"id": "34ddeac91633",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Water": {
-"id": "988d2cc3dd81",
-"outputs_id": Array[String](["37579807e5c5"]),
-"resource": "water",
-"variation": 0
-}
-},
-"filename": "window_overclocked_pump.tscn",
-"name": "overclocked_pump10",
-"position": Vector2(6240, 900),
-"window": "overclocked_pump"
-}, {
-"container_data": {
-"PanelContainer/MainContainer/Materials/HeavyWater": {
-"id": "2b96c2eb5044",
-"outputs_id": Array[String]([]),
-"resource": "heavy_water",
-"variation": 0
-},
-"PanelContainer/MainContainer/Power": {
-"id": "99cfad681b26",
-"outputs_id": Array[String]([]),
-"resource": "power",
-"variation": 0
-},
-"PanelContainer/MainContainer/Product": {
-"id": "9a37c61e5b5a",
-"outputs_id": Array[String](["0a82e1f4fdd7"]),
-"resource": "deuterium",
-"variation": 0
-}
-},
-"filename": "window_electrolyzer.tscn",
-"name": "electrolyzer60",
-"position": Vector2(8340, 1440),
-"window": "electrolyzer"
 }]
 connectors={
 "014e7ed35031": {
@@ -1989,6 +1989,6 @@ connectors={
 "custom_points": Array[Vector2]([])
 }
 }
-rect=Rect2(6240, 540, 4980, 2469)
+rect=Rect2(60, 60, 4560, 2469)
 icon="blueprint"
 version=4
