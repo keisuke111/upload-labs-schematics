@@ -1,0 +1,598 @@
+[schematic]
+
+name="核分裂＋タービン 20枠/80W"
+windows=[{
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "082f5203f1a2",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "f7c0c2191481",
+"outputs_id": Array[String](["b98eea53307d"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump0",
+"position": Vector2(1740, 540),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Energy": {
+"id": "29ed4201f211",
+"outputs_id": Array[String]([]),
+"resource": "kinetic_energy",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "a45891fb525c",
+"outputs_id": Array[String](["082f5203f1a2"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_dynamo.tscn",
+"name": "dynamo0",
+"position": Vector2(1320, 540),
+"window": "dynamo"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Boron": {
+"id": "93285bee3129",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Uranium": {
+"id": "3d42adad6ab8",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "b98eea53307d",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "bf33e6fe24eb",
+"outputs_id": Array[String](["baefc37568ec", "21382277580d", "b52a9471ca6a", "0c1a737e2c8e"]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_fission_reactor.tscn",
+"name": "fission_reactor0",
+"position": Vector2(2160, 540),
+"stability": 0,
+"window": "fission_reactor"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "2739fb0fd2d7",
+"outputs_id": Array[String](["7d7acd3d8157"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner11",
+"position": Vector2(900, 900),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "259bf31533fc",
+"outputs_id": Array[String](["3fca813ca940"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner02",
+"position": Vector2(900, 1020),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "66fac0d5dc1d",
+"outputs_id": Array[String](["47b027bf7070"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner12",
+"position": Vector2(900, 1140),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "a9ac071dca69",
+"outputs_id": Array[String](["6626a2c2189a"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner00",
+"position": Vector2(900, 1260),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "63b09e422ca3",
+"outputs_id": Array[String](["29ed4201f211"]),
+"resource": "kinetic_energy",
+"variation": 0
+}
+},
+"filename": "window_wind_turbine.tscn",
+"name": "wind_turbine0",
+"position": Vector2(900, 540),
+"window": "wind_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "bb92d639800c",
+"outputs_id": Array[String](["f102d87404c3"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner10",
+"position": Vector2(900, 1560),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "4b7cac4b7f21",
+"outputs_id": Array[String](["2baa59e5e738"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner1",
+"position": Vector2(900, 1680),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "727203f77799",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "ff85bd236f62",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "f102d87404c3",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "2baa59e5e738",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "b2608b0be1d3",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "de0a4dcfee37",
+"outputs_id": Array[String](["3d42adad6ab8"]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "faa8f4161593",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager0",
+"position": Vector2(1740, 780),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Boron": {
+"id": "21c31e02d876",
+"outputs_id": Array[String](["e96b3734c029"]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_boron_miner.tscn",
+"name": "boron_miner00",
+"position": Vector2(1320, 1380),
+"window": "boron_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "e96b3734c029",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "3ac13da35e75",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "d7f827995205",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "8a6e0bdffff1",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "73b912c3a378",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "d2efc3082e22",
+"outputs_id": Array[String](["93285bee3129"]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "ade4a7d01fae",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager2",
+"position": Vector2(1740, 1380),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Boron": {
+"id": "fe1ac56d8569",
+"outputs_id": Array[String](["3ac13da35e75"]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_boron_miner.tscn",
+"name": "boron_miner10",
+"position": Vector2(1320, 1500),
+"window": "boron_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Boron": {
+"id": "908964c26060",
+"outputs_id": Array[String](["d7f827995205"]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_boron_miner.tscn",
+"name": "boron_miner0",
+"position": Vector2(1320, 1620),
+"window": "boron_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Boron": {
+"id": "a1ce07bb983d",
+"outputs_id": Array[String](["8a6e0bdffff1"]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_boron_miner.tscn",
+"name": "boron_miner1",
+"position": Vector2(1320, 1740),
+"window": "boron_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "07e7f6ff14af",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "7d7acd3d8157",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "3fca813ca940",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "47b027bf7070",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "6626a2c2189a",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "35a064baeb68",
+"outputs_id": Array[String](["727203f77799"]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "fd71f11660fa",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager1",
+"position": Vector2(1320, 780),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "b8a2c287e239",
+"outputs_id": Array[String](["07e7f6ff14af"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner01",
+"position": Vector2(900, 780),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "e31937e046de",
+"outputs_id": Array[String](["ff85bd236f62"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner0",
+"position": Vector2(900, 1440),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "51c56d35e873",
+"outputs_id": Array[String](["754a1f9af6d2"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "21382277580d",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine2",
+"position": Vector2(2580, 780),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "acf1988f80c4",
+"outputs_id": Array[String](["689b17ace019"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "b52a9471ca6a",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1",
+"position": Vector2(2580, 1020),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "5d08a555eb09",
+"outputs_id": Array[String](["27eba2d1cb1f"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "0c1a737e2c8e",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine0",
+"position": Vector2(2580, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "14c73369e48d",
+"outputs_id": Array[String](["e0cbe7055869"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "baefc37568ec",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine3",
+"position": Vector2(2580, 540),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "e0cbe7055869",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "754a1f9af6d2",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "689b17ace019",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "27eba2d1cb1f",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "a6a0729b89ee",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "01c421b60097",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line0",
+"position": Vector2(2580, 1500),
+"window": "power_line"
+}]
+connectors={
+"07e7f6ff14af": {
+"custom_points": Array[Vector2]([])
+},
+"082f5203f1a2": {
+"custom_points": Array[Vector2]([])
+},
+"0c1a737e2c8e": {
+"custom_points": Array[Vector2]([])
+},
+"21382277580d": {
+"custom_points": Array[Vector2]([])
+},
+"27eba2d1cb1f": {
+"custom_points": Array[Vector2]([])
+},
+"29ed4201f211": {
+"custom_points": Array[Vector2]([])
+},
+"2baa59e5e738": {
+"custom_points": Array[Vector2]([])
+},
+"3ac13da35e75": {
+"custom_points": Array[Vector2]([])
+},
+"3d42adad6ab8": {
+"custom_points": Array[Vector2]([])
+},
+"3fca813ca940": {
+"custom_points": Array[Vector2]([])
+},
+"47b027bf7070": {
+"custom_points": Array[Vector2]([])
+},
+"6626a2c2189a": {
+"custom_points": Array[Vector2]([])
+},
+"689b17ace019": {
+"custom_points": Array[Vector2]([])
+},
+"727203f77799": {
+"custom_points": Array[Vector2]([])
+},
+"754a1f9af6d2": {
+"custom_points": Array[Vector2]([])
+},
+"7d7acd3d8157": {
+"custom_points": Array[Vector2]([])
+},
+"8a6e0bdffff1": {
+"custom_points": Array[Vector2]([])
+},
+"93285bee3129": {
+"custom_points": Array[Vector2]([])
+},
+"b52a9471ca6a": {
+"custom_points": Array[Vector2]([])
+},
+"b98eea53307d": {
+"custom_points": Array[Vector2]([])
+},
+"baefc37568ec": {
+"custom_points": Array[Vector2]([])
+},
+"d7f827995205": {
+"custom_points": Array[Vector2]([])
+},
+"e0cbe7055869": {
+"custom_points": Array[Vector2]([])
+},
+"e96b3734c029": {
+"custom_points": Array[Vector2]([])
+},
+"f102d87404c3": {
+"custom_points": Array[Vector2]([])
+},
+"ff85bd236f62": {
+"custom_points": Array[Vector2]([])
+}
+}
+rect=Rect2(900, 540, 2040, 1477)
+icon="blueprint"
+version=4
