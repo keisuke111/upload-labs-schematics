@@ -1,0 +1,203 @@
+[schematic]
+
+name="核分裂 ミニ 7枠/20W"
+windows=[{
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "1d1d394f26e3",
+"outputs_id": Array[String](["7fc2c29d958d"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_solar_panel.tscn",
+"name": "solar_panel0",
+"position": Vector2(1440, 2940),
+"window": "solar_panel"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Boron": {
+"id": "709ad1f0e555",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Uranium": {
+"id": "6c13c15d33b4",
+"outputs_id": Array[String]([]),
+"resource": "uranium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "a3bc2981e5bb",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "5e165ac3814f",
+"outputs_id": Array[String](["5a2495d36086"]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_fission_reactor.tscn",
+"name": "fission_reactor1",
+"position": Vector2(2280, 2940),
+"stability": 2,
+"window": "fission_reactor"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "7fc2c29d958d",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "e2aa26cbb028",
+"outputs_id": Array[String](["a3bc2981e5bb"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_electrical_pump.tscn",
+"name": "electric_pump0",
+"position": Vector2(1860, 2940),
+"window": "electric_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "8a333084aac5",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "9e742edf7e50",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "60ebc5f630ba",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "d88bd4258921",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "0440cf10cf5a",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "dde52608014b",
+"outputs_id": Array[String](["709ad1f0e555"]),
+"resource": "boron",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "6c189866af09",
+"outputs_id": Array[String]([]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager3",
+"position": Vector2(1860, 3240),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Uranium": {
+"id": "534ad514aafd",
+"outputs_id": Array[String](["6c13c15d33b4"]),
+"resource": "uranium",
+"variation": 0
+}
+},
+"filename": "window_uranium_miner.tscn",
+"name": "uranium_miner2",
+"position": Vector2(1440, 3120),
+"window": "uranium_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Boron": {
+"id": "f52c4a9d26ee",
+"outputs_id": Array[String](["8a333084aac5"]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_boron_miner.tscn",
+"name": "boron_miner3",
+"position": Vector2(1440, 3300),
+"window": "boron_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Boron": {
+"id": "abe0580b216e",
+"outputs_id": Array[String](["9e742edf7e50"]),
+"resource": "boron",
+"variation": 0
+}
+},
+"filename": "window_boron_miner.tscn",
+"name": "boron_miner2",
+"position": Vector2(1440, 3480),
+"window": "boron_miner"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "ba061cf8df6b",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "5a2495d36086",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine4",
+"position": Vector2(2280, 3420),
+"window": "steam_turbine"
+}]
+connectors={
+"5a2495d36086": {
+"custom_points": Array[Vector2]([])
+},
+"6c13c15d33b4": {
+"custom_points": Array[Vector2]([])
+},
+"709ad1f0e555": {
+"custom_points": Array[Vector2]([])
+},
+"7fc2c29d958d": {
+"custom_points": Array[Vector2]([])
+},
+"8a333084aac5": {
+"custom_points": Array[Vector2]([])
+},
+"9e742edf7e50": {
+"custom_points": Array[Vector2]([])
+},
+"a3bc2981e5bb": {
+"custom_points": Array[Vector2]([])
+}
+}
+rect=Rect2(1440, 2940, 1200, 743)
+icon="blueprint"
+version=4
