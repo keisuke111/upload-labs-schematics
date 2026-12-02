@@ -1,0 +1,4922 @@
+[schematic]
+
+name="電力 理論値 120枠/620W"
+windows=[{
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "27c8ac1d61a7",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "8d74b980975a",
+"outputs_id": Array[String](["93519ecd58a2"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter10",
+"position": Vector2(900, 60),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Deuterium": {
+"id": "346f9b6e697c",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Tritium": {
+"id": "1b119c01669c",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "9a5afd43b9f6",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "3e37e7006271",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "05ea0c050ffa",
+"outputs_id": Array[String](["5f3730a618f4", "297433c2c12b", "52f23f94f0c7", "65c64290cd65", "308fd5294ac6", "9444c8caf111", "32cd95b2a983", "a44ba56aa6b1", "74a4874efe6d", "0bb8274d8306", "04e9b6940b00", "e04a6917e618", "44291c626a60", "0f3af8a2f9b1", "b82960b5b3ac", "6f5db1ce80bd"]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_fusion_reactor.tscn",
+"injection": 16,
+"name": "fusion_reactor00",
+"position": Vector2(3000, 60),
+"window": "fusion_reactor"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "93519ecd58a2",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "037ca6c01f16",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "4d9114ba6d73",
+"outputs_id": Array[String](["c80d9c78c5f1"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer10",
+"position": Vector2(1740, 60),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "54dba7bc94dc",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "28d29e6e8ce3",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "5b26268338a6",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "ee96a8a15781",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "c941639a78ef",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "95be5f105e2f",
+"outputs_id": Array[String](["014e7ed35031"]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "7a298e9bd390",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager40",
+"position": Vector2(2580, 1260),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "c80d9c78c5f1",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "acb3348b1cea",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "f267c6d9b126",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "8e6a311a1bcb",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "2c34c90c34f8",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "a2995277f741",
+"outputs_id": Array[String](["8851b47b44a7"]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "33b7d6f7c574",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager30",
+"position": Vector2(2580, 60),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "9d6ab70d1a7c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "3e936e622bbf",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "ada28e7a6195",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "7d5a5965a2b3",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "ea6047cd2fff",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "43e06ee845f8",
+"outputs_id": Array[String](["c7f3082da3d5"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line20",
+"position": Vector2(3420, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "8851b47b44a7",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "a6e0b9696706",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "b64351ca2a2e",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "8ae281988062",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "0a82e1f4fdd7",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "37b135c64d02",
+"outputs_id": Array[String](["346f9b6e697c"]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "2d0ce687615d",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager60",
+"position": Vector2(2580, 660),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "66f0778d3db4",
+"outputs_id": Array[String](["3e936e622bbf"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "9444c8caf111",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine70",
+"position": Vector2(3420, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "014e7ed35031",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "f214df318cf3",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "3641e519193c",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "41c52b22246e",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "ecf8668fa582",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "c5a4ea17e941",
+"outputs_id": Array[String](["1b119c01669c"]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "190bc89e862e",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager70",
+"position": Vector2(2580, 1860),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "d2336cb2256c",
+"outputs_id": Array[String](["ada28e7a6195"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "32cd95b2a983",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine60",
+"position": Vector2(3420, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a06d3f447c10",
+"outputs_id": Array[String](["7d5a5965a2b3"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "a44ba56aa6b1",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine51",
+"position": Vector2(3420, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "d0ee39b3c060",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "c14873461524",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "f0c071614dd0",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "5e9ffa7a70ce",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "d07625029c46",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "4d8742d6c280",
+"outputs_id": Array[String](["ea6047cd2fff"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line11",
+"position": Vector2(3000, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "2608667b5c92",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "d92476cd5fd8",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "0b15bb69382d",
+"outputs_id": Array[String](["acb3348b1cea"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer20",
+"position": Vector2(2160, 60),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "ea9c211b9c90",
+"outputs_id": Array[String](["f0c071614dd0"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "52f23f94f0c7",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine20",
+"position": Vector2(3000, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "0ebaa1c26950",
+"outputs_id": Array[String](["5e9ffa7a70ce"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "65c64290cd65",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine00",
+"position": Vector2(3000, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "35698bc7ce1b",
+"outputs_id": Array[String](["9d6ab70d1a7c"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "308fd5294ac6",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine80",
+"position": Vector2(3420, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "81306be2610c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "795e35fa7b46",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "c69c24eecd05",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "e534f23b5047",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "c7f3082da3d5",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "23c5c0d4e657",
+"outputs_id": Array[String](["6e134ac9606b"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line40",
+"position": Vector2(3840, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "e79298804738",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "03e41c5eac99",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "c1161be9e513",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "c6d3a0571697",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "6e134ac9606b",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "1612ab827363",
+"outputs_id": Array[String](["8d8a43afd32c"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line00",
+"position": Vector2(4260, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "f4e15e394b9e",
+"outputs_id": Array[String](["e534f23b5047"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "0bb8274d8306",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine100",
+"position": Vector2(3840, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "9c2c7ed0be5f",
+"outputs_id": Array[String](["c69c24eecd05"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "74a4874efe6d",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine90",
+"position": Vector2(3840, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "530b79a5cb4d",
+"outputs_id": Array[String](["795e35fa7b46"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "e04a6917e618",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine120",
+"position": Vector2(3840, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "13716f7f1fda",
+"outputs_id": Array[String](["03e41c5eac99"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "0f3af8a2f9b1",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine160",
+"position": Vector2(4260, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "bce7db2d7ee1",
+"outputs_id": Array[String](["c1161be9e513"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "b82960b5b3ac",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine150",
+"position": Vector2(4260, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "b1c20f10c543",
+"outputs_id": Array[String](["c6d3a0571697"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "6f5db1ce80bd",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine140",
+"position": Vector2(4260, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "898373761093",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "fece4f4be1be",
+"outputs_id": Array[String](["2608667b5c92"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter30",
+"position": Vector2(1320, 60),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "76e5308375a9",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "fb8d68433f4a",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "190deba1b8be",
+"outputs_id": Array[String](["f267c6d9b126"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer00",
+"position": Vector2(1740, 360),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "244fe130f616",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "bd874e1fb4e4",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "af89cc4760ff",
+"outputs_id": Array[String](["8e6a311a1bcb"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer40",
+"position": Vector2(2160, 360),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "cbe49c782105",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "2d58fc1abb8f",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "8c25eea24074",
+"outputs_id": Array[String](["a6e0b9696706"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer30",
+"position": Vector2(1740, 660),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "d2e7e2636aff",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "1d6c52993c31",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "28a789471b5d",
+"outputs_id": Array[String](["b64351ca2a2e"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer50",
+"position": Vector2(2160, 660),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "03115a2b407f",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "18893efaf6db",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "ffa86eae8ff5",
+"outputs_id": Array[String](["8ae281988062"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer70",
+"position": Vector2(1740, 960),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "71031a43f8c9",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "4fcfd63724fb",
+"outputs_id": Array[String](["403a40b1e5c0"]),
+"resource": "lithium",
+"variation": 0
+}
+},
+"filename": "window_evaporation_tank.tscn",
+"name": "evaporation_tank00",
+"position": Vector2(900, 1320),
+"window": "evaporation_tank"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "403a40b1e5c0",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "f2b056fb8580",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "cf7467895717",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "7c8698dbf2e1",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "ed9d92053ce6",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "edbcb4509147",
+"outputs_id": Array[String](["edf7a555805d", "379c63286dbb", "6c65a34402ca", "8f7ab6daddee", "2cfc858a1b26", "f3946c33d683", "9e74dcef81e8", "247f239d2264"]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "aa132a427a60",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager50",
+"position": Vector2(1320, 1320),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "edf7a555805d",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "bd61b34c8f9b",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "42cf772e1794",
+"outputs_id": Array[String](["54dba7bc94dc"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator00",
+"position": Vector2(1740, 1320),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "379c63286dbb",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "1c9ca5d7dff8",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "10d2a45a215c",
+"outputs_id": Array[String](["28d29e6e8ce3"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator30",
+"position": Vector2(2160, 1320),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "8f7ab6daddee",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "f80daec968ff",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "977b63ff4ee5",
+"outputs_id": Array[String](["5b26268338a6"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator10",
+"position": Vector2(1740, 1620),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "6c65a34402ca",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "29e51114e717",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "b31d33235855",
+"outputs_id": Array[String](["ee96a8a15781"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator40",
+"position": Vector2(2160, 1620),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "2cfc858a1b26",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "ce7ae6383424",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "df9ffac9b023",
+"outputs_id": Array[String](["f214df318cf3"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator20",
+"position": Vector2(1740, 1920),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "f3946c33d683",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "882fce696dc9",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "fd3d8c233dcc",
+"outputs_id": Array[String](["3641e519193c"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator50",
+"position": Vector2(2160, 1920),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "9e74dcef81e8",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "3fca41c018f6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "d6dc7afb94ea",
+"outputs_id": Array[String](["41c52b22246e"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator60",
+"position": Vector2(1740, 2220),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "247f239d2264",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "68f6a4f33509",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "2a96f4efa51f",
+"outputs_id": Array[String](["ecf8668fa582"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator70",
+"position": Vector2(2160, 2220),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "3f9231ce86bd",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "ce18d76c0170",
+"outputs_id": Array[String](["244fe130f616"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter40",
+"position": Vector2(1320, 360),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "d95fe7374669",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "a8184a458ff2",
+"outputs_id": Array[String](["d2e7e2636aff"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter50",
+"position": Vector2(1320, 660),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "22092301f32e",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "75c8a6995adb",
+"outputs_id": Array[String](["2b96c2eb5044"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter70",
+"position": Vector2(1320, 960),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "80c1400844d7",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "7bad471a4306",
+"outputs_id": Array[String](["76e5308375a9"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter00",
+"position": Vector2(900, 360),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "c20ff1d983d7",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "ffbbb7e479e1",
+"outputs_id": Array[String](["cbe49c782105"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter20",
+"position": Vector2(900, 660),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "2d9c621c3db9",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "65a2fffad5a3",
+"outputs_id": Array[String](["03115a2b407f"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter60",
+"position": Vector2(900, 960),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "58ea03f8b15e",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "f86bb673d68d",
+"outputs_id": Array[String](["f2b056fb8580"]),
+"resource": "lithium",
+"variation": 0
+}
+},
+"filename": "window_evaporation_tank.tscn",
+"name": "evaporation_tank10",
+"position": Vector2(900, 1620),
+"window": "evaporation_tank"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "37579807e5c5",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "2f4e5dcf78a8",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "924e4fef4c63",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "050fee68224e",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "5f0bd9265a5f",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "2136c06ee419",
+"outputs_id": Array[String](["9a5afd43b9f6"]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "db3228bc066f",
+"outputs_id": Array[String](["eb51a68aaa40"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager10",
+"position": Vector2(480, 60),
+"ratio": 13.0,
+"ratio2": 7.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "8d0ad7838f41",
+"outputs_id": Array[String](["c14873461524"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "297433c2c12b",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine30",
+"position": Vector2(3000, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "eb51a68aaa40",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "f0a35702ec28",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "2b6dbadc01bf",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "80bf95ba7d2e",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "18e4143ef2c0",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "b12aa99afd21",
+"outputs_id": Array[String](["27c8ac1d61a7", "80c1400844d7", "c20ff1d983d7", "2d9c621c3db9", "22092301f32e", "d95fe7374669", "3f9231ce86bd", "898373761093"]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "a0c4a68adda3",
+"outputs_id": Array[String](["71031a43f8c9", "58ea03f8b15e"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager20",
+"position": Vector2(480, 660),
+"ratio": 19.0,
+"ratio2": 36.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "cc075c50e8f9",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "b37d2105aa19",
+"outputs_id": Array[String](["2f4e5dcf78a8"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump20",
+"position": Vector2(60, 600),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a4364ab69ad4",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "5489ebd8d59d",
+"outputs_id": Array[String](["924e4fef4c63"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump00",
+"position": Vector2(60, 780),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "ee6bf6b5cfd6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "dbcbfc2376ec",
+"outputs_id": Array[String](["050fee68224e"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump30",
+"position": Vector2(60, 960),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "e11f6eda2d09",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "76fa19b40746",
+"outputs_id": Array[String](["2b6dbadc01bf"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump60",
+"position": Vector2(60, 1440),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "c12079de9e42",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "171a115c6e30",
+"outputs_id": Array[String](["80bf95ba7d2e"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump80",
+"position": Vector2(60, 1620),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "5ab7d32fd696",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "a0eea409ae2d",
+"outputs_id": Array[String](["f0a35702ec28"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump50",
+"position": Vector2(60, 1260),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "34ddeac91633",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "988d2cc3dd81",
+"outputs_id": Array[String](["37579807e5c5"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump10",
+"position": Vector2(60, 420),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "2b96c2eb5044",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "99cfad681b26",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "9a37c61e5b5a",
+"outputs_id": Array[String](["0a82e1f4fdd7"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer60",
+"position": Vector2(2160, 960),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a2d4a03e0dd7",
+"outputs_id": Array[String](["81306be2610c"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "04e9b6940b00",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine110",
+"position": Vector2(3840, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "231fa16c751d",
+"outputs_id": Array[String](["e79298804738"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "44291c626a60",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine130",
+"position": Vector2(4260, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "d1d94e859bc8",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "c87c206bd906",
+"outputs_id": Array[String](["3ba0670b0684"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter100",
+"position": Vector2(5520, 60),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "3ba0670b0684",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "55ba3ff21e55",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "0488729ad886",
+"outputs_id": Array[String](["2d9301850e1b"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer100",
+"position": Vector2(6360, 60),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "2561ccb12037",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "172a6e4c2b19",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "4da0598f075a",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "820dcd90ea0f",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "500e56069035",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "58a27b07d755",
+"outputs_id": Array[String](["e35aa0eb83f2"]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "9d90b63cdec8",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager400",
+"position": Vector2(7200, 1260),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "2d9301850e1b",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "e3ef9dba848b",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "00fd2f934b41",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "cc5f3663c7db",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "aa245e00be0e",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "8bff0d015421",
+"outputs_id": Array[String](["3187c38a9681"]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "c48fc09c8262",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager300",
+"position": Vector2(7200, 60),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "c40452b512a7",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "1aa9c695b788",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "f9579b2493bf",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "624f21e132a7",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "c177f0214200",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "1502e080390b",
+"outputs_id": Array[String](["3fdc8bdf695a"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line200",
+"position": Vector2(8040, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "3187c38a9681",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "74300333cac2",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "d084b9c0572d",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "b2a5879580ad",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "53168aa62597",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "29ae2f816824",
+"outputs_id": Array[String](["a2c5efdffce5"]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "52b721487fc5",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager600",
+"position": Vector2(7200, 660),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "679798eb833f",
+"outputs_id": Array[String](["1aa9c695b788"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "0c621ac0fde5",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine700",
+"position": Vector2(8040, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "e35aa0eb83f2",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "88d53c090811",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "bd4f7833e101",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "85cf5b4f193e",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "210fcbb668da",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "ca0519da2ecf",
+"outputs_id": Array[String](["a6363b4201eb"]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "8a85b32df167",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager700",
+"position": Vector2(7200, 1860),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "af843690b49e",
+"outputs_id": Array[String](["f9579b2493bf"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "15ba4595b234",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine600",
+"position": Vector2(8040, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "9875958a4092",
+"outputs_id": Array[String](["624f21e132a7"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "a4dfd8414ba5",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine510",
+"position": Vector2(8040, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "75ecb14ae77c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "85055a62bd29",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "0252a138a685",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "9ac4df5a1ba6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "ed4954c46d6b",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "792ab12abe49",
+"outputs_id": Array[String](["c177f0214200"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line110",
+"position": Vector2(7620, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "1b2fae8d657a",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "d3d779f2c8fc",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "38681392d528",
+"outputs_id": Array[String](["e3ef9dba848b"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer200",
+"position": Vector2(6780, 60),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "e5b5f44b6fc8",
+"outputs_id": Array[String](["0252a138a685"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "30626eaf58b1",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine200",
+"position": Vector2(7620, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "646ac33680d8",
+"outputs_id": Array[String](["9ac4df5a1ba6"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "5c2d4784b76a",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine000",
+"position": Vector2(7620, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "02b3377019a4",
+"outputs_id": Array[String](["c40452b512a7"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "1090a17bbde7",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine800",
+"position": Vector2(8040, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "4861cb052117",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "d2e5e43a537c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "dc9f2ea8d6ec",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "189d1b0df8fb",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "3fdc8bdf695a",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "9b7f5a57b777",
+"outputs_id": Array[String](["ae80cdf31c63"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line400",
+"position": Vector2(8460, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "16039243ac3b",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "4be4cd62747a",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "eb0e9b14e0aa",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "1c6dc73709a9",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "ae80cdf31c63",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "0a420c9a1b5f",
+"outputs_id": Array[String](["d68a512fe976"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line000",
+"position": Vector2(8880, 1860),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "c3207cd822a4",
+"outputs_id": Array[String](["189d1b0df8fb"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "326bb5d4c98f",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1000",
+"position": Vector2(8460, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "311785e13944",
+"outputs_id": Array[String](["dc9f2ea8d6ec"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "c2f6e33b261a",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine900",
+"position": Vector2(8460, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "f9591bc834bc",
+"outputs_id": Array[String](["d2e5e43a537c"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "8e77c6e0a709",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1200",
+"position": Vector2(8460, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "0d55782ae7f9",
+"outputs_id": Array[String](["4861cb052117"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "06811c1f804b",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1100",
+"position": Vector2(8460, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "b98388076e3d",
+"outputs_id": Array[String](["16039243ac3b"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "a1cb90333c6a",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1300",
+"position": Vector2(8880, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "45fbbaa66700",
+"outputs_id": Array[String](["4be4cd62747a"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "e5e8e095b9c6",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1600",
+"position": Vector2(8880, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "c532303e3733",
+"outputs_id": Array[String](["eb0e9b14e0aa"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "d7003563386a",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1500",
+"position": Vector2(8880, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "c5f01f4186ee",
+"outputs_id": Array[String](["1c6dc73709a9"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "bb0c037b8bfc",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine1400",
+"position": Vector2(8880, 1560),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "2093b549b598",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "673c249d6843",
+"outputs_id": Array[String](["1b2fae8d657a"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter300",
+"position": Vector2(5940, 60),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "95b770e56fa0",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "9521e00b7304",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "9205ab4dd473",
+"outputs_id": Array[String](["00fd2f934b41"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer000",
+"position": Vector2(6360, 360),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "dfd1aa0afde3",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "9bad1c88166c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "45e7ea744834",
+"outputs_id": Array[String](["cc5f3663c7db"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer400",
+"position": Vector2(6780, 360),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "e64d8da4c809",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "a319ca16f421",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "255feee4bff0",
+"outputs_id": Array[String](["74300333cac2"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer300",
+"position": Vector2(6360, 660),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "4e9b90732759",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "c7cc2ddbb03f",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "0b6e8224066c",
+"outputs_id": Array[String](["d084b9c0572d"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer500",
+"position": Vector2(6780, 660),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "cad234580b63",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "604629eeb62d",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "4a89c7339569",
+"outputs_id": Array[String](["b2a5879580ad"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer700",
+"position": Vector2(6360, 960),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "eb13f504f9b2",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "3944ff9a331e",
+"outputs_id": Array[String](["f28293f18f37"]),
+"resource": "lithium",
+"variation": 0
+}
+},
+"filename": "window_evaporation_tank.tscn",
+"name": "evaporation_tank000",
+"position": Vector2(5520, 1320),
+"window": "evaporation_tank"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "f28293f18f37",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "c1a0495808b6",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "8c8db32ea70a",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "17ef89401025",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "88a872ae4da2",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "30026d8749e1",
+"outputs_id": Array[String](["e4c197870731", "d78719dd145f", "2af440fd7b58", "d6781d2061ae", "38632761994d", "c93c96e94f82", "8f13929f17d1", "72adf8752782"]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "798f3913ca6a",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager500",
+"position": Vector2(5940, 1320),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "e4c197870731",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "29bf173a01fc",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "a2893c4c5c5f",
+"outputs_id": Array[String](["2561ccb12037"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator000",
+"position": Vector2(6360, 1320),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "d78719dd145f",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "47443668cba6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "6a1526d17eae",
+"outputs_id": Array[String](["172a6e4c2b19"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator300",
+"position": Vector2(6780, 1320),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "d6781d2061ae",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "72e8c43b979f",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "709ddf8610df",
+"outputs_id": Array[String](["4da0598f075a"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator100",
+"position": Vector2(6360, 1620),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "2af440fd7b58",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "df7ea5314dc4",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "d2f8cc9488b7",
+"outputs_id": Array[String](["820dcd90ea0f"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator400",
+"position": Vector2(6780, 1620),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "38632761994d",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "0d7745a173a7",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "fe4a22c853ca",
+"outputs_id": Array[String](["88d53c090811"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator200",
+"position": Vector2(6360, 1920),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "c93c96e94f82",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "24c130cea35a",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "5b50c6e998a5",
+"outputs_id": Array[String](["bd4f7833e101"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator500",
+"position": Vector2(6780, 1920),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "8f13929f17d1",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "4441a45ac1e7",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "eae5899592c8",
+"outputs_id": Array[String](["85cf5b4f193e"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator600",
+"position": Vector2(6360, 2220),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "72adf8752782",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "9563bb151132",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "f28144a0440c",
+"outputs_id": Array[String](["210fcbb668da"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator700",
+"position": Vector2(6780, 2220),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "255aa842fcf6",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "c1eb8a9ec86c",
+"outputs_id": Array[String](["dfd1aa0afde3"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter400",
+"position": Vector2(5940, 360),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "6aa379d9ee4d",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "9e6f1b169814",
+"outputs_id": Array[String](["4e9b90732759"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter500",
+"position": Vector2(5940, 660),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "a1e49e0d3be3",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "3c994308243c",
+"outputs_id": Array[String](["c8f4abd2071a"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter700",
+"position": Vector2(5940, 960),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "f4036f32bd8f",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "d5383bbb4a46",
+"outputs_id": Array[String](["95b770e56fa0"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter000",
+"position": Vector2(5520, 360),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "d14e7674e65d",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "8ada82a7d132",
+"outputs_id": Array[String](["e64d8da4c809"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter200",
+"position": Vector2(5520, 660),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "a92277ab2614",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "a870eb820786",
+"outputs_id": Array[String](["cad234580b63"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter600",
+"position": Vector2(5520, 960),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "d871430f63c7",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "d81596b1b746",
+"outputs_id": Array[String](["c1a0495808b6"]),
+"resource": "lithium",
+"variation": 0
+}
+},
+"filename": "window_evaporation_tank.tscn",
+"name": "evaporation_tank100",
+"position": Vector2(5520, 1620),
+"window": "evaporation_tank"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "1d6e3220dfd4",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "d46696da50b8",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "bede391f6532",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "33c90cea2f53",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "2cee86a8e48b",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "a934ee6612a0",
+"outputs_id": Array[String](["d921a3ebaf10"]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "461eaa7c1228",
+"outputs_id": Array[String](["dcd5f340a3d7"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager100",
+"position": Vector2(5100, 60),
+"ratio": 13.0,
+"ratio2": 7.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "3a2908fccff9",
+"outputs_id": Array[String](["85055a62bd29"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "1f83457d51d0",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine300",
+"position": Vector2(7620, 960),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "dcd5f340a3d7",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "b6f963ac77a1",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "01797c1591d4",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "9b12694dd238",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "4d9a5e61caa0",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "9ee4efa8e2f8",
+"outputs_id": Array[String](["d1d94e859bc8", "f4036f32bd8f", "d14e7674e65d", "a92277ab2614", "a1e49e0d3be3", "6aa379d9ee4d", "255aa842fcf6", "2093b549b598"]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "1fc051c431a4",
+"outputs_id": Array[String](["eb13f504f9b2", "d871430f63c7"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager200",
+"position": Vector2(5100, 660),
+"ratio": 19.0,
+"ratio2": 36.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a218f666eac6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "51ece71c7354",
+"outputs_id": Array[String](["d46696da50b8"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump200",
+"position": Vector2(4680, 600),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "fb67f46ce2a3",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "473b9c275be7",
+"outputs_id": Array[String](["bede391f6532"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump000",
+"position": Vector2(4680, 780),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "31538d92a6f5",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "56fb0f569023",
+"outputs_id": Array[String](["33c90cea2f53"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump300",
+"position": Vector2(4680, 960),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "129566611862",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "c52317741f0a",
+"outputs_id": Array[String](["01797c1591d4"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump600",
+"position": Vector2(4680, 1440),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "360caafb5931",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "599cc271d384",
+"outputs_id": Array[String](["9b12694dd238"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump800",
+"position": Vector2(4680, 1620),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "664c366cd40d",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "68eab14c89eb",
+"outputs_id": Array[String](["b6f963ac77a1"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump500",
+"position": Vector2(4680, 1260),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "d0cc6f238fdb",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "dd7a4acffe09",
+"outputs_id": Array[String](["1d6e3220dfd4"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump100",
+"position": Vector2(4680, 420),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "c8f4abd2071a",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "b1077e5e441d",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "16c007762096",
+"outputs_id": Array[String](["53168aa62597"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer600",
+"position": Vector2(6780, 960),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Deuterium": {
+"id": "a2c5efdffce5",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Tritium": {
+"id": "a6363b4201eb",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "d921a3ebaf10",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "8d98c59dc4fa",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "a43118569aca",
+"outputs_id": Array[String](["c040fb875e80", "1f83457d51d0", "30626eaf58b1", "5c2d4784b76a", "1090a17bbde7", "0c621ac0fde5", "15ba4595b234", "a4dfd8414ba5", "c2f6e33b261a", "326bb5d4c98f", "06811c1f804b", "8e77c6e0a709", "a1cb90333c6a", "e5e8e095b9c6", "d7003563386a", "bb0c037b8bfc"]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_fusion_reactor.tscn",
+"injection": 16,
+"name": "fusion_reactor000",
+"position": Vector2(7620, 60),
+"window": "fusion_reactor"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "2d34ab990cc6",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "4c39d8bfc9cf",
+"outputs_id": Array[String](["7bc51bede039"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump01",
+"position": Vector2(9300, 360),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "3525dc3f1cfa",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "0b16c8e4a968",
+"outputs_id": Array[String](["c023ad454f55"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump020",
+"position": Vector2(9300, 840),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "6d6545f4d741",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Water": {
+"id": "25def462418b",
+"outputs_id": Array[String](["64593551c6dc"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_overclocked_pump.tscn",
+"name": "overclocked_pump010",
+"position": Vector2(9300, 600),
+"window": "overclocked_pump"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "2e8e693bdbef",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "a07872566f24",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "74a9970dfbbd",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "ad43ab5276c1",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "4a300aef95c4",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "abe4a3f01bec",
+"outputs_id": Array[String](["90e289a83be6", "d3dbd05a6376", "4ff9650cd565"]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "0adcb7eece70",
+"outputs_id": Array[String](["0c817cec02f1"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager11",
+"position": Vector2(9300, 1620),
+"ratio": 3.0,
+"ratio2": 7.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "a7d0f0403ea6",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "fe757310ab77",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "93f61560d35b",
+"outputs_id": Array[String](["eeaf4ae4ba20"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator20000",
+"position": Vector2(10140, 1320),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "2760c3400bee",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "8690b26f18e7",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "f7d8ed9ca1eb",
+"outputs_id": Array[String](["cd0915be3752"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator60000",
+"position": Vector2(10140, 1620),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "ba2487ec8862",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "f8e095d3aabd",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "1712ded1bf88",
+"outputs_id": Array[String](["a063664ea7ba"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer21",
+"position": Vector2(10140, 60),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "146a38a984d4",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "34e6672bd542",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "c6c3ffae89f2",
+"outputs_id": Array[String](["51ecabc27e14"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer11",
+"position": Vector2(10140, 360),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Lithium": {
+"id": "49031e7f38b4",
+"outputs_id": Array[String]([]),
+"resource": "lithium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "ddc056f98342",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "7eba1a7054e5",
+"outputs_id": Array[String](["15d59bf81447"]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_neutron_activator.tscn",
+"name": "neutron_activator10000",
+"position": Vector2(10140, 1020),
+"window": "neutron_activator"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "0c817cec02f1",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "fc02ef287bee",
+"outputs_id": Array[String](["49031e7f38b4", "a7d0f0403ea6", "2760c3400bee"]),
+"resource": "lithium",
+"variation": 0
+}
+},
+"filename": "window_evaporation_tank.tscn",
+"name": "evaporation_tank01",
+"position": Vector2(9720, 1020),
+"window": "evaporation_tank"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/HeavyWater": {
+"id": "ec03399748aa",
+"outputs_id": Array[String]([]),
+"resource": "heavy_water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "854a60fdeebe",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "dbdc2718af90",
+"outputs_id": Array[String](["a444f46539ef"]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_electrolyzer.tscn",
+"name": "electrolyzer01",
+"position": Vector2(10140, 660),
+"window": "electrolyzer"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "7bc51bede039",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "64593551c6dc",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "c023ad454f55",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "c96be6921690",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "a46ae343d8bf",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "b95ba60b9a5e",
+"outputs_id": Array[String](["d29e010735fc"]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "3b2b83ecc7e2",
+"outputs_id": Array[String](["2e8e693bdbef"]),
+"resource": "water",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager00",
+"position": Vector2(9300, 1080),
+"ratio": 1.0,
+"ratio2": 2.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "15d59bf81447",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "eeaf4ae4ba20",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "cd0915be3752",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "5f0f11ea6b80",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "56981f07e069",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "04f280cd678c",
+"outputs_id": Array[String](["8f8faae39ae4"]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "bbd93fea0911",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager21",
+"position": Vector2(10560, 600),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Deuterium": {
+"id": "66622b1da3b2",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Tritium": {
+"id": "8f8faae39ae4",
+"outputs_id": Array[String]([]),
+"resource": "tritium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "d29e010735fc",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "1024df4ce55c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "a217cc58207b",
+"outputs_id": Array[String](["98a3135de63b", "770027b12a41", "b21e136422d4", "6046efaa6e6f", "01db793c0910", "8a442ec424cb"]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_fusion_reactor.tscn",
+"injection": 6,
+"name": "fusion_reactor01",
+"position": Vector2(10560, 1140),
+"window": "fusion_reactor"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "e1fb9973bb77",
+"outputs_id": Array[String](["54b9ab5e547f"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "770027b12a41",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine80000",
+"position": Vector2(10980, 300),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "a165c08a6162",
+"outputs_id": Array[String](["a0690cfba8fc"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "b21e136422d4",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine30000",
+"position": Vector2(10980, 540),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "ab4a653a6ae7",
+"outputs_id": Array[String](["317a31c5d7b1"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "6046efaa6e6f",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine70000",
+"position": Vector2(10980, 780),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "d521723ed46a",
+"outputs_id": Array[String](["443e1f27ca69"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "01db793c0910",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine110000",
+"position": Vector2(10980, 1020),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "baa1e9e1eb07",
+"outputs_id": Array[String](["4dab4e33c15f"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "8a442ec424cb",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine120000",
+"position": Vector2(10980, 1260),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "07a9fffee42e",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "4dab4e33c15f",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "8d8a43afd32c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "d68a512fe976",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "96c9c31a852f",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "e3724fdf49e6",
+"outputs_id": Array[String](["e321e011a510"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line10",
+"position": Vector2(11400, 600),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "4ff9650cd565",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "d8df59d7ee53",
+"outputs_id": Array[String](["ec03399748aa"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter20000",
+"position": Vector2(9720, 660),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "d3dbd05a6376",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "4ffa0dbe9f9e",
+"outputs_id": Array[String](["146a38a984d4"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter00000",
+"position": Vector2(9720, 360),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "35d4dcd8cbee",
+"outputs_id": Array[String](["4855fa4fb537"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "98a3135de63b",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine40000",
+"position": Vector2(10980, 60),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "a063664ea7ba",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "51ecabc27e14",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "a444f46539ef",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "229b230ef2ef",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "963f1f949b2b",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output1/Splitted": {
+"id": "d9e1aa8ad6e4",
+"outputs_id": Array[String](["66622b1da3b2"]),
+"resource": "deuterium",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output2/Splitted": {
+"id": "a3a1c6ba327a",
+"outputs_id": Array[String]([]),
+"resource": "deuterium",
+"variation": 0
+}
+},
+"filename": "window_resource_flow_manager.tscn",
+"name": "resource_flow_manager31",
+"position": Vector2(10560, 60),
+"ratio": 1.0,
+"ratio2": 0.0,
+"window": "resource_flow_manager"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Materials/Water": {
+"id": "90e289a83be6",
+"outputs_id": Array[String]([]),
+"resource": "water",
+"variation": 0
+},
+"PanelContainer/MainContainer/Product": {
+"id": "e1f29433a994",
+"outputs_id": Array[String](["ba2487ec8862"]),
+"resource": "heavy_water",
+"variation": 0
+}
+},
+"filename": "window_water_filter.tscn",
+"name": "water_filter10000",
+"position": Vector2(9720, 60),
+"window": "water_filter"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "4855fa4fb537",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "54b9ab5e547f",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "a0690cfba8fc",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "317a31c5d7b1",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "443e1f27ca69",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "d8ac20c35642",
+"outputs_id": Array[String](["07a9fffee42e"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line01",
+"position": Vector2(11400, 60),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "3b098f5dd3df",
+"outputs_id": Array[String](["75ecb14ae77c"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "c040fb875e80",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine400",
+"position": Vector2(7620, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Power": {
+"id": "f26b0ee393c6",
+"outputs_id": Array[String](["d0ee39b3c060"]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Steam": {
+"id": "5f3730a618f4",
+"outputs_id": Array[String]([]),
+"resource": "steam",
+"variation": 0
+}
+},
+"filename": "window_steam_turbine.tscn",
+"name": "steam_turbine40",
+"position": Vector2(3000, 660),
+"window": "steam_turbine"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "0c8f633ee73c",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "5c6e8f304708",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "abc914567376",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "143f3d818157",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "92f86ae3d881",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "93be1d041376",
+"outputs_id": Array[String](["d0cc6f238fdb", "a218f666eac6", "fb67f46ce2a3", "31538d92a6f5", "664c366cd40d", "129566611862", "360caafb5931", "55ba3ff21e55", "9521e00b7304", "a319ca16f421", "d3d779f2c8fc", "9bad1c88166c", "604629eeb62d", "c7cc2ddbb03f", "b1077e5e441d", "29bf173a01fc", "47443668cba6", "72e8c43b979f", "df7ea5314dc4", "0d7745a173a7", "24c130cea35a", "4441a45ac1e7", "9563bb151132", "8d98c59dc4fa", "9fc21f5274f0"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line0100",
+"position": Vector2(4680, 60),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "9fc21f5274f0",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "6d0c018d332d",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "5e791beefe68",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "17c8e335b939",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "ed8a7224de59",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "f533e3bc375d",
+"outputs_id": Array[String](["2d34ab990cc6", "6d6545f4d741", "3525dc3f1cfa", "f8e095d3aabd", "34e6672bd542", "854a60fdeebe", "ddc056f98342", "fe757310ab77", "8690b26f18e7", "1024df4ce55c", "dd08decbd131"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line01010",
+"position": Vector2(9300, 60),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Input/0": {
+"id": "e321e011a510",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/1": {
+"id": "267205152e2d",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/2": {
+"id": "1826016494c1",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/3": {
+"id": "9ce050d54075",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Input/4": {
+"id": "4b8f88c59cec",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+},
+"PanelContainer/MainContainer/Output": {
+"id": "940a3cf2dabf",
+"outputs_id": Array[String](["34ddeac91633", "cc075c50e8f9", "a4364ab69ad4", "ee6bf6b5cfd6", "5ab7d32fd696", "e11f6eda2d09", "c12079de9e42", "037ca6c01f16", "fb8d68433f4a", "2d58fc1abb8f", "d92476cd5fd8", "bd874e1fb4e4", "18893efaf6db", "1d6c52993c31", "99cfad681b26", "bd61b34c8f9b", "1c9ca5d7dff8", "f80daec968ff", "29e51114e717", "ce7ae6383424", "882fce696dc9", "3fca41c018f6", "68f6a4f33509", "3e37e7006271", "0c8f633ee73c"]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_power_line.tscn",
+"name": "power_line010",
+"position": Vector2(60, 60),
+"window": "power_line"
+}, {
+"container_data": {
+"PanelContainer/MainContainer/Boost": {
+"id": "81537eadda44",
+"outputs_id": Array[String]([]),
+"resource": "boost_work",
+"variation": 0
+},
+"PanelContainer/MainContainer/Power": {
+"id": "dd08decbd131",
+"outputs_id": Array[String]([]),
+"resource": "power",
+"variation": 0
+}
+},
+"filename": "window_empowerer.tscn",
+"name": "empowerer0",
+"position": Vector2(11400, 1260),
+"window": "empowerer"
+}]
+connectors={
+"00fd2f934b41": {
+"custom_points": Array[Vector2]([])
+},
+"014e7ed35031": {
+"custom_points": Array[Vector2]([])
+},
+"01797c1591d4": {
+"custom_points": Array[Vector2]([])
+},
+"01db793c0910": {
+"custom_points": Array[Vector2]([])
+},
+"0252a138a685": {
+"custom_points": Array[Vector2]([])
+},
+"03115a2b407f": {
+"custom_points": Array[Vector2]([])
+},
+"037ca6c01f16": {
+"custom_points": Array[Vector2]([])
+},
+"03e41c5eac99": {
+"custom_points": Array[Vector2]([])
+},
+"04e9b6940b00": {
+"custom_points": Array[Vector2]([])
+},
+"050fee68224e": {
+"custom_points": Array[Vector2]([])
+},
+"06811c1f804b": {
+"custom_points": Array[Vector2]([])
+},
+"07a9fffee42e": {
+"custom_points": Array[Vector2]([])
+},
+"0a82e1f4fdd7": {
+"custom_points": Array[Vector2]([])
+},
+"0bb8274d8306": {
+"custom_points": Array[Vector2]([])
+},
+"0c621ac0fde5": {
+"custom_points": Array[Vector2]([])
+},
+"0c817cec02f1": {
+"custom_points": Array[Vector2]([])
+},
+"0c8f633ee73c": {
+"custom_points": Array[Vector2]([])
+},
+"0d7745a173a7": {
+"custom_points": Array[Vector2]([])
+},
+"0f3af8a2f9b1": {
+"custom_points": Array[Vector2]([])
+},
+"1024df4ce55c": {
+"custom_points": Array[Vector2]([])
+},
+"1090a17bbde7": {
+"custom_points": Array[Vector2]([])
+},
+"129566611862": {
+"custom_points": Array[Vector2]([])
+},
+"146a38a984d4": {
+"custom_points": Array[Vector2]([])
+},
+"15ba4595b234": {
+"custom_points": Array[Vector2]([])
+},
+"15d59bf81447": {
+"custom_points": Array[Vector2]([])
+},
+"16039243ac3b": {
+"custom_points": Array[Vector2]([])
+},
+"172a6e4c2b19": {
+"custom_points": Array[Vector2]([])
+},
+"18893efaf6db": {
+"custom_points": Array[Vector2]([])
+},
+"189d1b0df8fb": {
+"custom_points": Array[Vector2]([])
+},
+"1aa9c695b788": {
+"custom_points": Array[Vector2]([])
+},
+"1b119c01669c": {
+"custom_points": Array[Vector2]([])
+},
+"1b2fae8d657a": {
+"custom_points": Array[Vector2]([])
+},
+"1c6dc73709a9": {
+"custom_points": Array[Vector2]([])
+},
+"1c9ca5d7dff8": {
+"custom_points": Array[Vector2]([])
+},
+"1d6c52993c31": {
+"custom_points": Array[Vector2]([])
+},
+"1d6e3220dfd4": {
+"custom_points": Array[Vector2]([])
+},
+"1f83457d51d0": {
+"custom_points": Array[Vector2]([])
+},
+"2093b549b598": {
+"custom_points": Array[Vector2]([])
+},
+"210fcbb668da": {
+"custom_points": Array[Vector2]([])
+},
+"22092301f32e": {
+"custom_points": Array[Vector2]([])
+},
+"244fe130f616": {
+"custom_points": Array[Vector2]([])
+},
+"247f239d2264": {
+"custom_points": Array[Vector2]([])
+},
+"24c130cea35a": {
+"custom_points": Array[Vector2]([])
+},
+"255aa842fcf6": {
+"custom_points": Array[Vector2]([])
+},
+"2561ccb12037": {
+"custom_points": Array[Vector2]([])
+},
+"2608667b5c92": {
+"custom_points": Array[Vector2]([])
+},
+"2760c3400bee": {
+"custom_points": Array[Vector2]([])
+},
+"27c8ac1d61a7": {
+"custom_points": Array[Vector2]([])
+},
+"28d29e6e8ce3": {
+"custom_points": Array[Vector2]([])
+},
+"297433c2c12b": {
+"custom_points": Array[Vector2]([])
+},
+"29bf173a01fc": {
+"custom_points": Array[Vector2]([])
+},
+"29e51114e717": {
+"custom_points": Array[Vector2]([])
+},
+"2af440fd7b58": {
+"custom_points": Array[Vector2]([])
+},
+"2b6dbadc01bf": {
+"custom_points": Array[Vector2]([])
+},
+"2b96c2eb5044": {
+"custom_points": Array[Vector2]([])
+},
+"2cfc858a1b26": {
+"custom_points": Array[Vector2]([])
+},
+"2d34ab990cc6": {
+"custom_points": Array[Vector2]([])
+},
+"2d58fc1abb8f": {
+"custom_points": Array[Vector2]([])
+},
+"2d9301850e1b": {
+"custom_points": Array[Vector2]([])
+},
+"2d9c621c3db9": {
+"custom_points": Array[Vector2]([])
+},
+"2e8e693bdbef": {
+"custom_points": Array[Vector2]([])
+},
+"2f4e5dcf78a8": {
+"custom_points": Array[Vector2]([])
+},
+"30626eaf58b1": {
+"custom_points": Array[Vector2]([])
+},
+"308fd5294ac6": {
+"custom_points": Array[Vector2]([])
+},
+"31538d92a6f5": {
+"custom_points": Array[Vector2]([])
+},
+"317a31c5d7b1": {
+"custom_points": Array[Vector2]([])
+},
+"3187c38a9681": {
+"custom_points": Array[Vector2]([])
+},
+"326bb5d4c98f": {
+"custom_points": Array[Vector2]([])
+},
+"32cd95b2a983": {
+"custom_points": Array[Vector2]([])
+},
+"33c90cea2f53": {
+"custom_points": Array[Vector2]([])
+},
+"346f9b6e697c": {
+"custom_points": Array[Vector2]([])
+},
+"34ddeac91633": {
+"custom_points": Array[Vector2]([])
+},
+"34e6672bd542": {
+"custom_points": Array[Vector2]([])
+},
+"3525dc3f1cfa": {
+"custom_points": Array[Vector2]([])
+},
+"360caafb5931": {
+"custom_points": Array[Vector2]([])
+},
+"3641e519193c": {
+"custom_points": Array[Vector2]([])
+},
+"37579807e5c5": {
+"custom_points": Array[Vector2]([])
+},
+"379c63286dbb": {
+"custom_points": Array[Vector2]([])
+},
+"38632761994d": {
+"custom_points": Array[Vector2]([])
+},
+"3ba0670b0684": {
+"custom_points": Array[Vector2]([])
+},
+"3e37e7006271": {
+"custom_points": Array[Vector2]([])
+},
+"3e936e622bbf": {
+"custom_points": Array[Vector2]([])
+},
+"3f9231ce86bd": {
+"custom_points": Array[Vector2]([])
+},
+"3fca41c018f6": {
+"custom_points": Array[Vector2]([])
+},
+"3fdc8bdf695a": {
+"custom_points": Array[Vector2]([])
+},
+"403a40b1e5c0": {
+"custom_points": Array[Vector2]([])
+},
+"41c52b22246e": {
+"custom_points": Array[Vector2]([])
+},
+"44291c626a60": {
+"custom_points": Array[Vector2]([])
+},
+"443e1f27ca69": {
+"custom_points": Array[Vector2]([])
+},
+"4441a45ac1e7": {
+"custom_points": Array[Vector2]([])
+},
+"47443668cba6": {
+"custom_points": Array[Vector2]([])
+},
+"4855fa4fb537": {
+"custom_points": Array[Vector2]([])
+},
+"4861cb052117": {
+"custom_points": Array[Vector2]([])
+},
+"49031e7f38b4": {
+"custom_points": Array[Vector2]([])
+},
+"4be4cd62747a": {
+"custom_points": Array[Vector2]([])
+},
+"4da0598f075a": {
+"custom_points": Array[Vector2]([])
+},
+"4dab4e33c15f": {
+"custom_points": Array[Vector2]([])
+},
+"4e9b90732759": {
+"custom_points": Array[Vector2]([])
+},
+"4ff9650cd565": {
+"custom_points": Array[Vector2]([])
+},
+"51ecabc27e14": {
+"custom_points": Array[Vector2]([])
+},
+"52f23f94f0c7": {
+"custom_points": Array[Vector2]([])
+},
+"53168aa62597": {
+"custom_points": Array[Vector2]([])
+},
+"54b9ab5e547f": {
+"custom_points": Array[Vector2]([])
+},
+"54dba7bc94dc": {
+"custom_points": Array[Vector2]([])
+},
+"55ba3ff21e55": {
+"custom_points": Array[Vector2]([])
+},
+"58ea03f8b15e": {
+"custom_points": Array[Vector2]([])
+},
+"5ab7d32fd696": {
+"custom_points": Array[Vector2]([])
+},
+"5b26268338a6": {
+"custom_points": Array[Vector2]([])
+},
+"5c2d4784b76a": {
+"custom_points": Array[Vector2]([])
+},
+"5e9ffa7a70ce": {
+"custom_points": Array[Vector2]([])
+},
+"5f3730a618f4": {
+"custom_points": Array[Vector2]([])
+},
+"604629eeb62d": {
+"custom_points": Array[Vector2]([])
+},
+"6046efaa6e6f": {
+"custom_points": Array[Vector2]([])
+},
+"624f21e132a7": {
+"custom_points": Array[Vector2]([])
+},
+"64593551c6dc": {
+"custom_points": Array[Vector2]([])
+},
+"65c64290cd65": {
+"custom_points": Array[Vector2]([])
+},
+"664c366cd40d": {
+"custom_points": Array[Vector2]([])
+},
+"66622b1da3b2": {
+"custom_points": Array[Vector2]([])
+},
+"68f6a4f33509": {
+"custom_points": Array[Vector2]([])
+},
+"6aa379d9ee4d": {
+"custom_points": Array[Vector2]([])
+},
+"6c65a34402ca": {
+"custom_points": Array[Vector2]([])
+},
+"6d6545f4d741": {
+"custom_points": Array[Vector2]([])
+},
+"6e134ac9606b": {
+"custom_points": Array[Vector2]([])
+},
+"6f5db1ce80bd": {
+"custom_points": Array[Vector2]([])
+},
+"71031a43f8c9": {
+"custom_points": Array[Vector2]([])
+},
+"72adf8752782": {
+"custom_points": Array[Vector2]([])
+},
+"72e8c43b979f": {
+"custom_points": Array[Vector2]([])
+},
+"74300333cac2": {
+"custom_points": Array[Vector2]([])
+},
+"74a4874efe6d": {
+"custom_points": Array[Vector2]([])
+},
+"75ecb14ae77c": {
+"custom_points": Array[Vector2]([])
+},
+"76e5308375a9": {
+"custom_points": Array[Vector2]([])
+},
+"770027b12a41": {
+"custom_points": Array[Vector2]([])
+},
+"795e35fa7b46": {
+"custom_points": Array[Vector2]([])
+},
+"7bc51bede039": {
+"custom_points": Array[Vector2]([])
+},
+"7d5a5965a2b3": {
+"custom_points": Array[Vector2]([])
+},
+"80bf95ba7d2e": {
+"custom_points": Array[Vector2]([])
+},
+"80c1400844d7": {
+"custom_points": Array[Vector2]([])
+},
+"81306be2610c": {
+"custom_points": Array[Vector2]([])
+},
+"820dcd90ea0f": {
+"custom_points": Array[Vector2]([])
+},
+"85055a62bd29": {
+"custom_points": Array[Vector2]([])
+},
+"854a60fdeebe": {
+"custom_points": Array[Vector2]([])
+},
+"85cf5b4f193e": {
+"custom_points": Array[Vector2]([])
+},
+"8690b26f18e7": {
+"custom_points": Array[Vector2]([])
+},
+"882fce696dc9": {
+"custom_points": Array[Vector2]([])
+},
+"8851b47b44a7": {
+"custom_points": Array[Vector2]([])
+},
+"88d53c090811": {
+"custom_points": Array[Vector2]([])
+},
+"898373761093": {
+"custom_points": Array[Vector2]([])
+},
+"8a442ec424cb": {
+"custom_points": Array[Vector2]([])
+},
+"8ae281988062": {
+"custom_points": Array[Vector2]([])
+},
+"8d8a43afd32c": {
+"custom_points": Array[Vector2]([])
+},
+"8d98c59dc4fa": {
+"custom_points": Array[Vector2]([])
+},
+"8e6a311a1bcb": {
+"custom_points": Array[Vector2]([])
+},
+"8e77c6e0a709": {
+"custom_points": Array[Vector2]([])
+},
+"8f13929f17d1": {
+"custom_points": Array[Vector2]([])
+},
+"8f7ab6daddee": {
+"custom_points": Array[Vector2]([])
+},
+"8f8faae39ae4": {
+"custom_points": Array[Vector2]([])
+},
+"90e289a83be6": {
+"custom_points": Array[Vector2]([])
+},
+"924e4fef4c63": {
+"custom_points": Array[Vector2]([])
+},
+"93519ecd58a2": {
+"custom_points": Array[Vector2]([])
+},
+"9444c8caf111": {
+"custom_points": Array[Vector2]([])
+},
+"9521e00b7304": {
+"custom_points": Array[Vector2]([])
+},
+"9563bb151132": {
+"custom_points": Array[Vector2]([])
+},
+"95b770e56fa0": {
+"custom_points": Array[Vector2]([])
+},
+"98a3135de63b": {
+"custom_points": Array[Vector2]([])
+},
+"99cfad681b26": {
+"custom_points": Array[Vector2]([])
+},
+"9a5afd43b9f6": {
+"custom_points": Array[Vector2]([])
+},
+"9ac4df5a1ba6": {
+"custom_points": Array[Vector2]([])
+},
+"9b12694dd238": {
+"custom_points": Array[Vector2]([])
+},
+"9bad1c88166c": {
+"custom_points": Array[Vector2]([])
+},
+"9d6ab70d1a7c": {
+"custom_points": Array[Vector2]([])
+},
+"9e74dcef81e8": {
+"custom_points": Array[Vector2]([])
+},
+"9fc21f5274f0": {
+"custom_points": Array[Vector2]([])
+},
+"a063664ea7ba": {
+"custom_points": Array[Vector2]([])
+},
+"a0690cfba8fc": {
+"custom_points": Array[Vector2]([])
+},
+"a1cb90333c6a": {
+"custom_points": Array[Vector2]([])
+},
+"a1e49e0d3be3": {
+"custom_points": Array[Vector2]([])
+},
+"a218f666eac6": {
+"custom_points": Array[Vector2]([])
+},
+"a2c5efdffce5": {
+"custom_points": Array[Vector2]([])
+},
+"a319ca16f421": {
+"custom_points": Array[Vector2]([])
+},
+"a4364ab69ad4": {
+"custom_points": Array[Vector2]([])
+},
+"a444f46539ef": {
+"custom_points": Array[Vector2]([])
+},
+"a44ba56aa6b1": {
+"custom_points": Array[Vector2]([])
+},
+"a4dfd8414ba5": {
+"custom_points": Array[Vector2]([])
+},
+"a6363b4201eb": {
+"custom_points": Array[Vector2]([])
+},
+"a6e0b9696706": {
+"custom_points": Array[Vector2]([])
+},
+"a7d0f0403ea6": {
+"custom_points": Array[Vector2]([])
+},
+"a92277ab2614": {
+"custom_points": Array[Vector2]([])
+},
+"acb3348b1cea": {
+"custom_points": Array[Vector2]([])
+},
+"ada28e7a6195": {
+"custom_points": Array[Vector2]([])
+},
+"ae80cdf31c63": {
+"custom_points": Array[Vector2]([])
+},
+"b1077e5e441d": {
+"custom_points": Array[Vector2]([])
+},
+"b21e136422d4": {
+"custom_points": Array[Vector2]([])
+},
+"b2a5879580ad": {
+"custom_points": Array[Vector2]([])
+},
+"b64351ca2a2e": {
+"custom_points": Array[Vector2]([])
+},
+"b6f963ac77a1": {
+"custom_points": Array[Vector2]([])
+},
+"b82960b5b3ac": {
+"custom_points": Array[Vector2]([])
+},
+"ba2487ec8862": {
+"custom_points": Array[Vector2]([])
+},
+"bb0c037b8bfc": {
+"custom_points": Array[Vector2]([])
+},
+"bd4f7833e101": {
+"custom_points": Array[Vector2]([])
+},
+"bd61b34c8f9b": {
+"custom_points": Array[Vector2]([])
+},
+"bd874e1fb4e4": {
+"custom_points": Array[Vector2]([])
+},
+"bede391f6532": {
+"custom_points": Array[Vector2]([])
+},
+"c023ad454f55": {
+"custom_points": Array[Vector2]([])
+},
+"c040fb875e80": {
+"custom_points": Array[Vector2]([])
+},
+"c1161be9e513": {
+"custom_points": Array[Vector2]([])
+},
+"c12079de9e42": {
+"custom_points": Array[Vector2]([])
+},
+"c14873461524": {
+"custom_points": Array[Vector2]([])
+},
+"c177f0214200": {
+"custom_points": Array[Vector2]([])
+},
+"c1a0495808b6": {
+"custom_points": Array[Vector2]([])
+},
+"c20ff1d983d7": {
+"custom_points": Array[Vector2]([])
+},
+"c2f6e33b261a": {
+"custom_points": Array[Vector2]([])
+},
+"c40452b512a7": {
+"custom_points": Array[Vector2]([])
+},
+"c69c24eecd05": {
+"custom_points": Array[Vector2]([])
+},
+"c6d3a0571697": {
+"custom_points": Array[Vector2]([])
+},
+"c7cc2ddbb03f": {
+"custom_points": Array[Vector2]([])
+},
+"c7f3082da3d5": {
+"custom_points": Array[Vector2]([])
+},
+"c80d9c78c5f1": {
+"custom_points": Array[Vector2]([])
+},
+"c8f4abd2071a": {
+"custom_points": Array[Vector2]([])
+},
+"c93c96e94f82": {
+"custom_points": Array[Vector2]([])
+},
+"cad234580b63": {
+"custom_points": Array[Vector2]([])
+},
+"cbe49c782105": {
+"custom_points": Array[Vector2]([])
+},
+"cc075c50e8f9": {
+"custom_points": Array[Vector2]([])
+},
+"cc5f3663c7db": {
+"custom_points": Array[Vector2]([])
+},
+"cd0915be3752": {
+"custom_points": Array[Vector2]([])
+},
+"ce7ae6383424": {
+"custom_points": Array[Vector2]([])
+},
+"d084b9c0572d": {
+"custom_points": Array[Vector2]([])
+},
+"d0cc6f238fdb": {
+"custom_points": Array[Vector2]([])
+},
+"d0ee39b3c060": {
+"custom_points": Array[Vector2]([])
+},
+"d14e7674e65d": {
+"custom_points": Array[Vector2]([])
+},
+"d1d94e859bc8": {
+"custom_points": Array[Vector2]([])
+},
+"d29e010735fc": {
+"custom_points": Array[Vector2]([])
+},
+"d2e5e43a537c": {
+"custom_points": Array[Vector2]([])
+},
+"d2e7e2636aff": {
+"custom_points": Array[Vector2]([])
+},
+"d3d779f2c8fc": {
+"custom_points": Array[Vector2]([])
+},
+"d3dbd05a6376": {
+"custom_points": Array[Vector2]([])
+},
+"d46696da50b8": {
+"custom_points": Array[Vector2]([])
+},
+"d6781d2061ae": {
+"custom_points": Array[Vector2]([])
+},
+"d68a512fe976": {
+"custom_points": Array[Vector2]([])
+},
+"d7003563386a": {
+"custom_points": Array[Vector2]([])
+},
+"d78719dd145f": {
+"custom_points": Array[Vector2]([])
+},
+"d871430f63c7": {
+"custom_points": Array[Vector2]([])
+},
+"d921a3ebaf10": {
+"custom_points": Array[Vector2]([])
+},
+"d92476cd5fd8": {
+"custom_points": Array[Vector2]([])
+},
+"d95fe7374669": {
+"custom_points": Array[Vector2]([])
+},
+"dc9f2ea8d6ec": {
+"custom_points": Array[Vector2]([])
+},
+"dcd5f340a3d7": {
+"custom_points": Array[Vector2]([])
+},
+"dd08decbd131": {
+"custom_points": Array[Vector2]([])
+},
+"ddc056f98342": {
+"custom_points": Array[Vector2]([])
+},
+"df7ea5314dc4": {
+"custom_points": Array[Vector2]([])
+},
+"dfd1aa0afde3": {
+"custom_points": Array[Vector2]([])
+},
+"e04a6917e618": {
+"custom_points": Array[Vector2]([])
+},
+"e11f6eda2d09": {
+"custom_points": Array[Vector2]([])
+},
+"e321e011a510": {
+"custom_points": Array[Vector2]([])
+},
+"e35aa0eb83f2": {
+"custom_points": Array[Vector2]([])
+},
+"e3ef9dba848b": {
+"custom_points": Array[Vector2]([])
+},
+"e4c197870731": {
+"custom_points": Array[Vector2]([])
+},
+"e534f23b5047": {
+"custom_points": Array[Vector2]([])
+},
+"e5e8e095b9c6": {
+"custom_points": Array[Vector2]([])
+},
+"e64d8da4c809": {
+"custom_points": Array[Vector2]([])
+},
+"e79298804738": {
+"custom_points": Array[Vector2]([])
+},
+"ea6047cd2fff": {
+"custom_points": Array[Vector2]([])
+},
+"eb0e9b14e0aa": {
+"custom_points": Array[Vector2]([])
+},
+"eb13f504f9b2": {
+"custom_points": Array[Vector2]([])
+},
+"eb51a68aaa40": {
+"custom_points": Array[Vector2]([])
+},
+"ec03399748aa": {
+"custom_points": Array[Vector2]([])
+},
+"ecf8668fa582": {
+"custom_points": Array[Vector2]([])
+},
+"edf7a555805d": {
+"custom_points": Array[Vector2]([])
+},
+"ee6bf6b5cfd6": {
+"custom_points": Array[Vector2]([])
+},
+"ee96a8a15781": {
+"custom_points": Array[Vector2]([])
+},
+"eeaf4ae4ba20": {
+"custom_points": Array[Vector2]([])
+},
+"f0a35702ec28": {
+"custom_points": Array[Vector2]([])
+},
+"f0c071614dd0": {
+"custom_points": Array[Vector2]([])
+},
+"f214df318cf3": {
+"custom_points": Array[Vector2]([])
+},
+"f267c6d9b126": {
+"custom_points": Array[Vector2]([])
+},
+"f28293f18f37": {
+"custom_points": Array[Vector2]([])
+},
+"f2b056fb8580": {
+"custom_points": Array[Vector2]([])
+},
+"f3946c33d683": {
+"custom_points": Array[Vector2]([])
+},
+"f4036f32bd8f": {
+"custom_points": Array[Vector2]([])
+},
+"f80daec968ff": {
+"custom_points": Array[Vector2]([])
+},
+"f8e095d3aabd": {
+"custom_points": Array[Vector2]([])
+},
+"f9579b2493bf": {
+"custom_points": Array[Vector2]([])
+},
+"fb67f46ce2a3": {
+"custom_points": Array[Vector2]([])
+},
+"fb8d68433f4a": {
+"custom_points": Array[Vector2]([])
+},
+"fe757310ab77": {
+"custom_points": Array[Vector2]([])
+}
+}
+rect=Rect2(60, 60, 11700, 2469)
+icon="blueprint"
+version=4
